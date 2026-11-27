@@ -70,7 +70,3 @@ sistema.exe
 ```
 
 Também é possível utilizar um compilador online que permita trabalhar com vários arquivos em C.
-
-## Objetivo do trabalho
-
-Com esse projeto, colocamos em prática os conteúdos estudados durante o curso, principalmente a criação de funções, a organização do código em módulos e o uso de estruturas de dados em linguagem C.
