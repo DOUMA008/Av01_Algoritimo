@@ -68,5 +68,3 @@ Depois, para executar no Windows:
 ```bash
 sistema.exe
 ```
-
-Também é possível utilizar um compilador online que permita trabalhar com vários arquivos em C.
