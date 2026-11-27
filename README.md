@@ -68,3 +68,4 @@ Depois, para executar no Windows:
 ```bash
 sistema.exe
 ```
+NA PASTA CLÍNICA TEM AS IMAGENS DO CISTEMA OPERANDO!!
